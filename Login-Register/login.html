@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login \ Register</title>
+    <link rel="stylesheet" href="../src/css/login.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/AliAghayev132/iconsall/src/css/icons/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav__left">
+                <a href="../index.html">BOXCARS</a>
+            </div>
+            <div class="nav__right">
+                <a href="../index.html">Home</a>
+                <a href="../Listing/listing.html">Listing</a>
+                <a href="../Detail/detail.html">Detail</a>
+                <a href="../Blog Full/blogfull.html">Blog Full</a>
+                <a href="../Blog Detail/blogdetail.html">Blog Detail</a>
+                <a href="../About/about.html">About</a>
+                <a href="../Contact/contact.html">Contact</a>
+                <a href="../Login-Register/login.html">Login \ Register</a>
+                <a class="nav__right__submit" href="../Login-Register/login.html">Submit Listing</a>
+            </div>
+        </nav>
+    </header>
+    <section>
+        <div class="login-container">
+            <div class="login-page">
+            <div class="login-card">
+            <div class="login-tabs">
+            <button class="login-tab is-active" id="sign-in-tab">Sign In</button>
+            <button class="login-tab" id="register-tab">Register</button>
+            </div>
+        
+            <div class="login-content is-active" id="sign-in-content">
+            <form class="login-form">
+                <input type="text" placeholder="Username Or Email" required>
+                <input type="password" placeholder="Password" required>
+                
+                <div class="login-options">
+                    <label class="login-checkbox">
+                        <input type="checkbox">
+                        Keep me signed in
+                    </label>
+                    <a href="#" class="login-forgot">Lost Your Password?</a>
+                </div>
+                
+                <button type="submit" class="login-btn">Login &rarr;</button>
+                
+                <div class="login-separator">OR</div>
+                
+                <div class="social-login">
+                    <button type="button" class="social-btn social-btn--facebook">
+                        <i class="fab fa-facebook-f"></i> Login with Facebook
+                    </button>
+                    <button type="button" class="social-btn social-btn--google">
+                        <i class="fab fa-google"></i> Login with Google
+                    </button>
+                </div>
+                
+                <p class="login-demo">Username: demo | Password: demo</p>
+            </form>
+            </div>
+        
+            <div class="login-content" id="register-content">
+            <form class="register-form">
+                <input type="text" placeholder="User Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Re-enter Password" required>
+                
+                <div class="register-agreement">
+                    <label class="login-checkbox">
+                        <input type="checkbox" required>
+                        I have read and accept the Terms and Privacy Policy
+                    </label>
+                </div>
+                
+                <button type="submit" class="login-btn">REGISTER</button>
+                
+                <div class="login-separator">OR</div>
+                
+                <div class="social-login">
+                    <button type="button" class="social-btn social-btn--facebook">
+                        <i class="fab fa-facebook-f"></i> Login with Facebook
+                    </button>
+                    <button type="button" class="social-btn social-btn--google">
+                        <i class="fab fa-google"></i> Login with Google
+                    </button>
+                </div>
+            </form>
+            </div>
+            </div>
+            </div>
+        </div>   
+    </section>
+    <footer>
+        <div class="contact">
+            <div class="contact__headline">
+                <h2>Join BoxCar</h2>
+                <p>Receive pricing updates, shopping tips & more!</p>
+            </div>
+            <div class="contact__email">
+                <form action="">
+                    <input type="email" name="Email" placeholder="Your email address" required>
+                    <button>Sign Up</button>
+                </form>
+            </div>
+        </div>
+        <div class="lists">
+            <div class="list__company">
+                <ul>
+                    <li class="heading">Company</li>
+                    <li>About Us</li>
+                    <li>Blog</li>
+                    <li>Services</li>
+                    <li>FAQs</li>
+                    <li>Terms</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+            <div class="list__quicklinks">
+                <ul>
+                    <li class="heading">Quick Links</li>
+                    <li>Get in Touch</li>
+                    <li>Help Center</li>
+                    <li>Live Chat</li>
+                    <li>How it works</li>
+                </ul>
+            </div>
+            <div class="list__ourbrands">
+                <ul>
+                    <li class="heading">Our Brands</li>
+                    <li>Mercedes Benz</li>
+                    <li>Porsche</li>
+                    <li>Audi</li>
+                    <li>Nissan</li>
+                    <li>Rolls-Royce</li>
+                    <li>Maserati</li>
+                    <li>Koenigsegg</li>
+                    <li>Bugatti</li>
+                </ul>
+            </div>
+            <div class="list__vehicletype">
+                <ul>
+                    <li class="heading">Vehicle Type</li>
+                    <li>Sedan</li>
+                    <li>Hatchback</li>
+                    <li>Coupe</li>
+                    <li>SUV</li>
+                    <li>Hybrid</li>
+                    <li>Electric</li>
+                    <li>Convertible</li>
+                    <li>Roadster</li>
+                </ul>
+            </div>
+            <div class="list__connect">
+                <div class="list__connect__appheadline">
+                    <h2>Our Mobile App</h2>
+                </div>
+                <div class="list__connect__app">
+                    <i class = "bx bxl-apple"></i>
+                    <p>Download on the Apple Store</p>
+                </div>
+                <div class="list__connect__app">
+                    <i class = "bx bxl-play-store"></i>
+                    <p>Get it on Google Play</p>
+                </div>
+                <div class="list__connect__socialheadline">
+                    <h2>Connect With Us</h2>
+                </div>
+                <div class="list__connect__social">
+                    <i class = "bx bxl-facebook"></i>
+                    <i class = "bx bxl-instagram"></i>
+                    <i class = "bx bxl-twitter"></i>
+                    <i class = "bx bxl-tiktok"></i>
+                    <i class = "bx bxl-linkedin"></i>
+                </div>
+            </div>
+        </div>
+        <div class="ending">
+            <p>© 2025 Boxcars.com. All rights reserved.</p>
+            <p>Terms & Conditions <i class = "fa-solid fa-circle"></i>  Privacy Notice</p>
+        </div>
+    </footer>
+    <script src="../src/js/script.js"></script>
+</body>
+</html>
